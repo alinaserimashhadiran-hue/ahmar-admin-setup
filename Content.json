@@ -27,12 +27,12 @@
   ],
   "users": [
     {
-      "username": "zarmackaron",
-      "displayName": "زرماکارون",
-      "income": "120000",
-      "avatar": "images/avatar_zarmackaron_01b7250f44.jpg",
-      "salt": "ah_mxe9dykf5ow30",
-      "passwordHash": "cb170a703fbba6076530b2c83045ed54d28178f4c9fbbd2b12cb2e9a6c63363c"
+      "username": "123",
+      "displayName": "123",
+      "income": "100",
+      "avatar": "",
+      "salt": "ah_mxe9mnmng9ere",
+      "passwordHash": "bed7de41e1b9eace0e18c4bc20c62da08f5bd0733dcbf1b2bfbe57930bc5a1d0"
     }
   ]
 }
