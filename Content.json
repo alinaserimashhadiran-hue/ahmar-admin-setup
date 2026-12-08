@@ -25,5 +25,14 @@
       "file": "media/ah_mxe8je1bvx2vy_Giraffe_flying_over_savanna_9f03167e_2K.jpg"
     }
   ],
-  "users": []
+  "users": [
+    {
+      "username": "zarmackaron",
+      "displayName": "زرماکارون",
+      "income": "120000",
+      "avatar": "images/avatar_zarmackaron_01b7250f44.jpg",
+      "salt": "ah_mxe9dykf5ow30",
+      "passwordHash": "cb170a703fbba6076530b2c83045ed54d28178f4c9fbbd2b12cb2e9a6c63363c"
+    }
+  ]
 }
